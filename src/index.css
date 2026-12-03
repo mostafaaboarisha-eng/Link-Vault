@@ -13,6 +13,8 @@
   --color-text-secondary: #45556C;
   --color-text-muted: #62748E;
   --color-text-placeholder: #90A1B9;
+  --color-text-lable : #CAD5E2;
+  --color-text-badge : #8EC5FF;
 
   --color-border: #E2E8F0;
   --color-border-strong: #CAD5E2;
@@ -32,6 +34,8 @@
   --color-dark-surface: #0F172B;
   --color-dark-surface-secondary: #1D293D;
   --color-dark-border: #314158;
+  --color-dark-badge: #162456;
+  --color-badge-border: #1C398E80;
   --color-dark-text: #F8FAFC;
   --color-dark-text-secondary: #90A1B9;
 
@@ -44,7 +48,11 @@
   --spacing-6: 24px;
   --spacing-8: 32px;
   --spacing-10: 40px;
+  --spacing-10.5: 42px;
+  --spacing-11: 44px;
   --spacing-12: 48px;
+  --spacing-md-btn: 185px;
+  --spacing-field-lg: 382.4px;
 
   /* Border Radius */
   --radius-sm: 4px;
